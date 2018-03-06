@@ -1,5 +1,4 @@
 # Le langage C#, l’utilisation des concepts de l'orienté objet
-![](https://image.freepik.com/free-vector/geometric-background-with-text-of-coming-soon_1017-5069.jpg)
 
 [for Beginners](https://youtu.be/V6JQ5ipua54)         
 [Fundamentals](https://youtu.be/nRjHGKaJY8M) of Bob Tabor   
