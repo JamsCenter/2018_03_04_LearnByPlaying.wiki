@@ -41,6 +41,6 @@
                 // first line for movement commands, second line no longer used (see the protocol in the statement for details)
                 Console.WriteLine("WAIT");
                 Console.WriteLine("WAIT");
+            }
         }
     }
-}
