@@ -80,15 +80,3 @@ _You must know those subjects but it is not required to create your first games_
 - Data Hiding  
 
 
-------------------------------
-
-# Learn by playing 
-[![](https://github.com/JamsCenter/2017_12_22_LearnCodeByPlaying/blob/master/WebRef/Codingame.PNG?raw=true)](https://github.com/JamsCenter/2017_12_22_LearnCodeByPlaying/wiki)
-
-
------------------------------
-
-
-Interface <- Adapter <- 
-
-
